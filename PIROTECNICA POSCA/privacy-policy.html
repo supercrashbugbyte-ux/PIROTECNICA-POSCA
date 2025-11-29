@@ -1,0 +1,207 @@
+  <!DOCTYPE html>
+  <html lang="it">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Pirotecnica Posca Staletti</title>
+    <meta name="description" content="Scopri come Pirotecnica Posca a Staletti protegge i tuoi dati personali in conformità al GDPR.">
+    <link rel="canonical" href="https://www.pirotecnicaposca.it/privacy-policy.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  </head>
+  <body>
+    <!-- ====================== HEADER FISSO & NAVBAR ====================== -->
+    <header class="bg-primary text-white sticky top-0 z-50 shadow-xl">
+      <div class="container mx-auto px-4 max-w-7xl">
+        <div class="flex justify-between items-center h-20">
+
+          <!-- Logo -->
+          <div class="flex items-center">
+            <a href="index.html">
+              <img src="assets/images/pirotecnica.jpg" alt="Pirotecnica Posca" class="h-14 rounded-lg">
+            </a>
+            <span class="ml-4 text-2xl font-['Bebas_Neue'] hidden lg:block">PIROTECNICA POSCA</span>
+          </div>
+
+          <!-- Menu Desktop -->
+          <nav class="hidden lg:flex items-center space-x-8 text-lg font-medium">
+            <a href="index.html" class="hover:text-accent transition">Home</a>
+            <a href="catalogo.html" class="hover:text-accent transition">Catalogo</a>
+            <a href="chi-siamo.html" class="hover:text-accent transition">Chi Siamo</a>
+            <a href="contatti.html" class="hover:text-accent transition">Contatti</a>
+
+            <!-- Carrello (solo acquirenti) -->
+            <a href="cart.html" class="buyer-only hidden relative hover:text-accent transition">
+              <i class="fas fa-shopping-cart text-xl"></i>
+              <span id="cart-count" class="absolute -top-3 -right-3 bg-white text-primary text-xs font-bold rounded-full w-6 h-6 flex items-center justify-center">0</span>
+            </a>
+
+            <!-- Gestisci Prodotti (venditori/admin) -->
+            <a href="catalogo.html#gestisci" class="seller-admin-only hidden bg-accent px-5 py-2 rounded-lg hover:bg-white hover:text-primary transition">
+              Gestisci Prodotti
+            </a>
+
+            <!-- Utente / Login / Logout -->
+            <div class="flex items-center space-x-4 border-l border-white/30 pl-8">
+              <span id="user-name" class="font-semibold hidden"></span>
+              <a href="auth.html" id="login-btn" class="bg-red text-primary px-6 py-3 rounded-lg font-bold hover:bg-accent hover:text-white transition shadow-md">Accedi</a>
+              <button id="logout-btn" class="hidden bg-red-600 px-5 py-2 rounded-lg hover:bg-red-700 transition font-bold">Esci</button>
+            </div>
+          </nav>
+
+          <!-- Hamburger Mobile -->
+          <button class="hamburger lg:hidden text-3xl focus:outline-none">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu Mobile -->
+      <div class="mobile-menu fixed top-20 left-0 right-0 bg-primary text-white transform -translate-y-full opacity-0 transition-all duration-300 lg:hidden">
+        <nav class="container mx-auto px-6 py-8 space-y-6 text-xl font-medium">
+          <a href="index.html" class="block hover:text-accent transition">Home</a>
+          <a href="catalogo.html" class="block hover:text-accent transition">Catalogo</a>
+          <a href="chi-siamo.html" class="block hover:text-accent transition">Chi Siamo</a>
+          <a href="contatti.html" class="block hover:text-accent transition">Contatti</a>
+
+          <a href="cart.html" class="buyer-only hidden block hover:text-accent flex items-center justify-between">
+            Carrello <span id="cart-count-mobile" class="bg-white text-primary text-sm font-bold rounded-full w-8 h-8 flex items-center justify-center">0</span>
+          </a>
+
+          <a href="ordini.html" class="buyer-only hidden block hover:text-accent">I Miei Ordini</a>
+
+          <a href="catalogo.html#gestisci" class="seller-admin-only hidden block bg-accent py-3 rounded-lg text-center hover:bg-white hover:text-primary">
+            Gestisci Prodotti
+          </a>
+
+          <div class="border-t border-white/30 pt-6 space-y-4">
+            <div class="text-center">
+              <span id="user-name-mobile" class="block font-bold text-xl mb-3"></span>
+              <a href="auth.html" id="mobile-login-btn" class="block w-full bg-red text-primary py-4 rounded-lg font-bold hover:bg-accent hover:text-white transition shadow-md text-center">Accedi</a>
+              <button id="mobile-logout-btn" class="hidden block w-full bg-red-600 text-white py-3 rounded-lg font-bold mt-3">Esci</button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+  <section class="container mx-auto py-12">
+    <h1 class="text-3xl font-bold text-center mb-8 fade-in">Privacy Policy</h1>
+    <div class="prose max-w-3xl mx-auto fade-in" style="animation-delay: 0.2s;">
+      <p class="text-lg">Ultimo aggiornamento: 24 aprile 2025</p>
+      <p>La presente Privacy Policy descrive come <strong>Pirotecnica Posca</strong> raccoglie, utilizza e protegge i dati personali degli utenti del sito <a href="index.html" class="text-accent hover:underline">www.pirotecnicaposca.it</a>, in conformità al Regolamento Generale sulla Protezione dei Dati (GDPR).</p>
+
+      <h2 class="text-2xl font-semibold mt-8">Dati raccolti</h2>
+      <p>Raccogliamo i seguenti tipi di dati:</p>
+      <ul class="list-disc pl-6">
+        <li><strong>Dati forniti volontariamente</strong>: Nome, email, numero di telefono e messaggi inviati tramite il modulo di contatto o la newsletter.</li>
+        <li><strong>Dati raccolti automaticamente</strong>: Informazioni sull’uso del sito (es. pagine visitate, tempo di permanenza) tramite cookie e strumenti analitici come Google Analytics.</li>
+      </ul>
+
+      <h2 class="text-2xl font-semibold mt-8">Finalità del trattamento</h2>
+      <p>Utilizziamo i dati per:</p>
+      <ul class="list-disc pl-6">
+        <li>Rispondere alle tue richieste di preventivo o informazioni.</li>
+        <li>Inviare comunicazioni promozionali, se hai sottoscritto la newsletter.</li>
+        <li>Migliorare il sito tramite analisi statistiche anonime.</li>
+      </ul>
+
+      <h2 class="text-2xl font-semibold mt-8">Base giuridica</h2>
+      <p>Il trattamento dei dati si basa su:</p>
+      <ul class="list-disc pl-6">
+        <li>Il tuo consenso (es. per newsletter o cookie non tecnici).</li>
+        <li>L’esecuzione di un contratto o di misure precontrattuali (es. gestione delle richieste).</li>
+        <li>Il nostro interesse legittimo a migliorare il sito.</li>
+      </ul>
+
+      <h2 class="text-2xl font-semibold mt-8">Condivisione dei dati</h2>
+      <p>I tuoi dati possono essere condivisi con:</p>
+      <ul class="list-disc pl-6">
+        <li>Fornitori di servizi (es. hosting, email marketing) che agiscono come responsabili del trattamento.</li>
+        <li>Autorità competenti, se richiesto dalla legge.</li>
+      </ul>
+
+      <h2 class="text-2xl font-semibold mt-8">Diritti dell’utente</h2>
+      <p>Hai il diritto di:</p>
+      <ul class="list-disc pl-6">
+        <li>Accedere, rettificare o cancellare i tuoi dati.</li>
+        <li>Limitare o opporti al trattamento.</li>
+        <li>Revocare il consenso in qualsiasi momento.</li>
+        <li>Presentare un reclamo al Garante per la Protezione dei Dati.</li>
+      </ul>
+      <p>Per esercitare questi diritti, contattaci all’indirizzo email qui sotto.</p>
+
+      <h2 class="text-2xl font-semibold mt-8">Contatti</h2>
+      <p>Per domande sulla Privacy Policy, contattaci:</p>
+      <ul class="list-disc pl-6">
+        <li>Email: <a href="mailto:info@pirotecnicaposca.it" class="text-accent hover:underline">info@pirotecnicaposca.it</a></li>
+        <li>Telefono: +39 338 833 5179</li>
+        <li>Indirizzo: Località Monastria Snc, Staletti, CZ, 88069, Italia</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="bg-primary text-white py-16">
+    <div class="container mx-auto px-6 max-w-7xl">
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+
+        <!-- Colonna 1 – Logo + Info Azienda -->
+        <div class="flex flex-col items-center md:items-start">
+          <a href="index.html" class="mb-6">
+            <img src="assets/images/pirotecnica.jpg" alt="Pirotecnica Posca" class="h-24 rounded-lg shadow-xl">
+          </a>
+          <div class="space-y-2 text-lg">
+            <p class="font-semibold">Pirotecnica Posca</p>
+            <p class="opacity-90">Località Monastria Snc<br>88069 Stalettì (CZ) - Italia</p>
+            <p class="opacity-90">P.IVA: 03520550793</p>
+            <p class="opacity-90">Sede Legale: Via Pace 2, Stalettì (CZ)</p>
+          </div>
+        </div>
+
+        <!-- Colonna 2 – Contatti -->
+        <div class="flex flex-col items-center md:items-start space-y-4 text-lg">
+          <h3 class="text-2xl font-['Bebas_Neue'] mb-4 text-accent">Contatti</h3>
+          <p>
+            <i class="fas fa-envelope mr-3"></i>
+            <a href="mailto:info@pirotecnicaposca.it" class="hover:text-accent transition">info@pirotecnicaposca.it</a>
+          </p>
+          <p>
+            <i class="fas fa-phone mr-3"></i>
+            <a href="tel:+393388335179" class="hover:text-accent transition">+39 338 833 5179</a>
+          </p>
+          <div class="flex space-x-6 mt-6">
+            <a href="https://www.facebook.com/PirotecnicaPosca" target="_blank" class="text-3xl hover:text-accent transition">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/PirotecnicaPosca" target="_blank" class="text-3xl hover:text-accent transition">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Colonna 3 – Link Legali -->
+        <div class="flex flex-col items-center md:items-end space-y-3">
+          <h3 class="text-2xl font-['Bebas_Neue'] mb-6 text-accent">Informazioni</h3>
+          <ul class="space-y-3 text-lg">
+            <li><a href="privacy-policy.html" class="hover:text-accent transition">Privacy Policy</a></li>
+            <li><a href="cookie-policy.html" class="hover:text-accent transition">Cookie Policy</a></li>
+            <li><a href="pagamenti-spedizioni.html" class="hover:text-accent transition">Pagamenti e Spedizioni</a></li>
+            <li><a href="termini-condizioni.html" class="hover:text-accent transition">Termini e Condizioni</a></li>
+          </ul>
+          <p class="mt-10 text-sm opacity-70">
+            © 2025 Pirotecnica Posca<br>Tutti i diritti riservati.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="assets/js/script.js"></script>
+  </body>
+  </html>

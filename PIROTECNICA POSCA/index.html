@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pirotecnica Posca - Fuochi d’Artificio e Spettacoli a Staletti, Calabria</title>
+  <meta name="description" content="Pirotecnica Posca offre fuochi d’artificio, spettacoli pirotecnici e articoli per eventi indimenticabili a Staletti, Calabria.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Pirotecnica Posca - Fuochi d’Artificio e Spettacoli a Staletti">
+  <meta property="og:description" content="Scopri i migliori fuochi d’artificio e spettacoli pirotecnici per matrimoni, eventi e celebrazioni a Staletti, Calabria.">
+  <meta property="og:image" content="https://www.pirotecnicaposca.it/assets/images/pirotecnica.jpg">
+  <meta property="og:url" content="https://www.pirotecnicaposca.it/index.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pirotecnica Posca - Fuochi d’Artificio e Spettacoli a Staletti">
+  <meta name="twitter:description" content="Scopri i migliori fuochi d’artificio e spettacoli pirotecnici per matrimoni, eventi e celebrazioni a Staletti, Calabria.">
+  <meta name="twitter:image" content="https://www.pirotecnicaposca.it/assets/images/pirotecnica.jpg">
+  <link rel="canonical" href="https://www.pirotecnicaposca.it/index.html">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+</head>
+<body>
+  <!-- COOKIE BANNER – 100% GDPR 2025 -->
+  <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-gray-900 text-white p-5 shadow-2xl z-50 transform translate-y-full transition-transform duration-500">
+    <div class="container mx-auto max-w-5xl flex flex-col md:flex-row items-center justify-between gap-6">
+
+      <div class="text-center md:text-left text-sm md:text-base">
+        <p class="font-semibold mb-2">Usiamo i cookie per darti il miglior servizio possibile 🍪</p>
+        <p class="opacity-90">
+          Questo sito utilizza cookie tecnici (necessari) e, con il tuo consenso, cookie di profilazione e di terze parti (Google Analytics, Facebook Pixel, ecc.).
+          Leggi la nostra
+          <a href="cookie-policy.html" class="underline hover:text-accent">Cookie Policy</a> e
+          <a href="privacy-policy.html" class="underline hover:text-accent">Privacy Policy</a>.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+        <button id="accept-all-cookies" class="bg-accent hover:bg-red-700 text-white font-bold px-8 py-3 rounded-lg transition transform hover:scale-105">
+          Accetta tutti
+        </button>
+        <button id="reject-non-essential" class="bg-gray-700 hover:bg-gray-600 text-white font-bold px-8 py-3 rounded-lg transition">
+          Solo necessari
+        </button>
+        <button id="open-cookie-settings" class="text-white underline hover:text-accent text-sm">
+          Personalizza
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL IMPOSTAZIONI COOKIE (facoltativo ma super professionale) -->
+  <div id="cookie-modal" class="fixed inset-0 bg-black/70 flex items-center justify-center z-50 hidden">
+    <div class="bg-white text-gray-800 rounded-2xl p-8 max-w-lg w-full mx-4 max-h-screen overflow-y-auto">
+      <h3 class="text-2xl font-bold mb-6">Gestione Cookie</h3>
+      <div class="space-y-5">
+        <label class="flex items-center justify-between cursor-pointer">
+          <div>
+            <p class="font-semibold">Cookie tecnici</p>
+            <p class="text-sm text-gray-600">Necessari per il funzionamento del sito</p>
+          </div>
+          <span class="text-green-600 font-bold">Sempre attivi</span>
+        </label>
+        <label class="flex items-center justify-between cursor-pointer">
+          <div>
+            <p class="font-semibold">Cookie analitici</p>
+            <p class="text-sm text-gray-600">Google Analytics (anonimizzati)</p>
+          </div>
+          <input type="checkbox" checked data-category="analytics" class="w-6 h-6 text-accent">
+        </label>
+        <label class="flex items-center justify-between cursor-pointer">
+          <div>
+            <p class="font-semibold">Cookie marketing</p>
+            <p class="text-sm text-gray-600">Facebook Pixel, pubblicità mirata</p>
+          </div>
+          <input type="checkbox" data-category="marketing" class="w-6 h-6 text-accent">
+        </label>
+      </div>
+      <div class="mt-8 flex gap-4">
+        <button id="save-cookie-prefs" class="bg-accent text-white px-6 py-3 rounded-lg font-bold w-full">Salva preferenze</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================== HEADER FISSO & NAVBAR ====================== -->
+  <header class="bg-primary text-white sticky top-0 z-50 shadow-xl">
+    <div class="container mx-auto px-4 max-w-7xl">
+      <div class="flex justify-between items-center h-20">
+
+        <!-- Logo -->
+        <div class="flex items-center">
+          <a href="index.html">
+            <img src="assets/images/pirotecnica.jpg" alt="Pirotecnica Posca" class="h-14 rounded-lg">
+          </a>
+          <span class="ml-4 text-2xl font-['Bebas_Neue'] hidden lg:block">PIROTECNICA POSCA</span>
+        </div>
+
+        <!-- Menu Desktop -->
+        <nav class="hidden lg:flex items-center space-x-8 text-lg font-medium">
+          <a href="index.html" class="hover:text-accent transition">Home</a>
+          <a href="catalogo.html" class="hover:text-accent transition">Catalogo</a>
+          <a href="chi-siamo.html" class="hover:text-accent transition">Chi Siamo</a>
+          <a href="contatti.html" class="hover:text-accent transition">Contatti</a>
+
+          <!-- Carrello (solo acquirenti) -->
+          <a href="cart.html" class="buyer-only hidden relative hover:text-accent transition">
+            <i class="fas fa-shopping-cart text-xl"></i>
+            <span id="cart-count" class="absolute -top-3 -right-3 bg-white text-primary text-xs font-bold rounded-full w-6 h-6 flex items-center justify-center">0</span>
+          </a>
+
+          <!-- Gestisci Prodotti (venditori/admin) -->
+          <a href="catalogo.html#gestisci" class="seller-admin-only hidden bg-accent px-5 py-2 rounded-lg hover:bg-white hover:text-primary transition">
+            Gestisci Prodotti
+          </a>
+
+          <!-- Utente / Login / Logout -->
+          <div class="flex items-center space-x-4 border-l border-white/30 pl-8">
+            <span id="user-name" class="font-semibold hidden"></span>
+            <a href="auth.html" id="login-btn" class="bg-red text-primary px-6 py-3 rounded-lg font-bold hover:bg-accent hover:text-white transition shadow-md">Accedi</a>
+            <button id="logout-btn" class="hidden bg-red-600 px-5 py-2 rounded-lg hover:bg-red-700 transition font-bold">Esci</button>
+          </div>
+        </nav>
+
+        <!-- Hamburger Mobile -->
+        <button class="hamburger lg:hidden text-3xl focus:outline-none">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu fixed top-20 left-0 right-0 bg-primary text-white transform -translate-y-full opacity-0 transition-all duration-300 lg:hidden">
+      <nav class="container mx-auto px-6 py-8 space-y-6 text-xl font-medium">
+        <a href="index.html" class="block hover:text-accent transition">Home</a>
+        <a href="catalogo.html" class="block hover:text-accent transition">Catalogo</a>
+        <a href="chi-siamo.html" class="block hover:text-accent transition">Chi Siamo</a>
+        <a href="contatti.html" class="block hover:text-accent transition">Contatti</a>
+
+        <a href="cart.html" class="buyer-only hidden block hover:text-accent flex items-center justify-between">
+          Carrello <span id="cart-count-mobile" class="bg-white text-primary text-sm font-bold rounded-full w-8 h-8 flex items-center justify-center">0</span>
+        </a>
+
+        <a href="ordini.html" class="buyer-only hidden block hover:text-accent">I Miei Ordini</a>
+
+        <a href="catalogo.html#gestisci" class="seller-admin-only hidden block bg-accent py-3 rounded-lg text-center hover:bg-white hover:text-primary">
+          Gestisci Prodotti
+        </a>
+
+        <div class="border-t border-white/30 pt-6 space-y-4">
+          <div class="text-center">
+            <span id="user-name-mobile" class="block font-bold text-xl mb-3"></span>
+            <a href="auth.html" id="mobile-login-btn" class="block w-full bg-red text-primary py-4 rounded-lg font-bold hover:bg-accent hover:text-white transition shadow-md text-center">Accedi</a>
+            <button id="mobile-logout-btn" class="hidden block w-full bg-red-600 text-white py-3 rounded-lg font-bold mt-3">Esci</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Slogan Section -->
+  <section class="slogan-section text-center py-16 bg-primary">
+    <h1 class="text-5xl md:text-6xl font-['Bebas_Neue'] text-white fade-in">Accendi le tue Emozioni</h1>
+    <p class="mt-4 text-lg md:text-xl font-['Roboto'] text-white">Vendita fuochi artificiali e articoli pirotecnici</p>
+    <p class="mt-2 text-lg md:text-xl font-['Roboto'] text-white">Eventi, Compleanni, Cerimonie, Spettacoli Piromusicali, Feste Aziendali, Matrimoni</p>
+  </section>
+
+  <!-- Hero Video -->
+  <section class="hero-video relative">
+    <video autoplay muted loop playsinline class="w-full max-h-[80vh] object-cover" poster="assets/images/firework-fallback.jpg">
+      <source src="assets/images/firework.mov" type="video/mp4">
+      Il tuo browser non supporta il tag video.
+    </video>
+  </section>
+
+  <!-- Sezione Fuochi d’Artificio -->
+  <section class="container mx-auto max-w-6xl py-20 bg-gray-100">
+    <h2 class="text-4xl font-['Bebas_Neue'] text-center mb-8 text-primary fade-in">Fuochi d’Artificio a Staletti, Calabria</h2>
+    <p class="text-center text-lg text-gray-700 max-w-4xl mx-auto">Pirotecnica Posca è il tuo partner per spettacoli pirotecnici indimenticabili. Offriamo fuochi d’artificio per matrimoni, eventi aziendali, compleanni e feste. Scegli tra fontane, razzi, fumogeni e spettacoli personalizzati.</p>
+    <a href="catalogo.html" class="block text-center mt-6 text-accent text-lg font-semibold hover:underline">Esplora il nostro catalogo completo</a>
+  </section>
+
+  <!-- Sezione Categorie -->
+  <section class="container mx-auto max-w-6xl py-20">
+    <h2 class="text-4xl font-['Bebas_Neue'] text-center mb-8 text-primary fade-in">Esplora le nostre categorie</h2>
+    <div class="icon-grid grid grid-cols-2 md:grid-cols-4 gap-8">
+      <a href="catalogo.html#fontane" class="icon-item text-center fade-in">
+        <img src="assets/images/fontane pirotecnica.png" alt="Fontane pirotecniche per eventi a Staletti" class="icon-image mx-auto" onerror="this.style.display='none';this.nextSibling.style.display='block';">
+        <span class="icon-fallback text-red-600" style="display: none;">Icona Fontane Mancante</span>
+        <p class="mt-3 font-['Roboto'] font-semibold text-primary">Fontane</p>
+      </a>
+      <a href="catalogo.html#razzi" class="icon-item text-center fade-in">
+        <img src="assets/images/razzi pirotecnica.png" alt="Razzi pirotecnici per spettacoli a Staletti" class="icon-image mx-auto" onerror="this.style.display='none';this.nextSibling.style.display='block';">
+        <span class="icon-fallback text-red-600" style="display: none;">Icona Razzi Mancante</span>
+        <p class="mt-3 font-['Roboto'] font-semibold text-primary">Razzi</p>
+      </a>
+      <a href="catalogo.html#fumogeni" class="icon-item text-center fade-in">
+        <img src="assets/images/fumogeni pirotecnica.png" alt="Fumogeni colorati per eventi a Staletti" class="icon-image mx-auto" onerror="this.style.display='none';this.nextSibling.style.display='block';">
+        <span class="icon-fallback text-red-600" style="display: none;">Icona Fumogeni Mancante</span>
+        <p class="mt-3 font-['Roboto'] font-semibold text-primary">Fumogeni</p>
+      </a>
+      <a href="catalogo.html#spettacoli" class="icon-item text-center fade-in">
+        <img src="assets/images/spettacoli pirotecnica.png" alt="Spettacoli pirotecnici personalizzati a Staletti" class="icon-image mx-auto" onerror="this.style.display='none';this.nextSibling.style.display='block';">
+        <span class="icon-fallback text-red-600" style="display: none;">Icona Spettacoli Mancante</span>
+        <p class="mt-3 font-['Roboto'] font-semibold text-primary">Spettacoli</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Sezione Social -->
+  <section class="container mx-auto max-w-6xl py-20 bg-gray-100">
+    <h2 class="text-4xl font-['Bebas_Neue'] text-center mb-8 text-primary fade-in">Seguici sui social</h2>
+    <div class="flex justify-center space-x-6">
+      <a href="https://www.facebook.com/PirotecnicaPosca" class="text-accent hover:text-[#b91c1c] text-2xl"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/PirotecnicaPosca" class="text-accent hover:text-[#b91c1c] text-2xl"><i class="fab fa-instagram"></i></a>
+    </div>
+  </section>
+
+  <footer class="bg-primary text-white py-16">
+    <div class="container mx-auto px-6 max-w-7xl">
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+
+        <!-- Colonna 1 – Logo + Info Azienda -->
+        <div class="flex flex-col items-center md:items-start">
+          <a href="index.html" class="mb-6">
+            <img src="assets/images/pirotecnica.jpg" alt="Pirotecnica Posca" class="h-24 rounded-lg shadow-xl">
+          </a>
+          <div class="space-y-2 text-lg">
+            <p class="font-semibold">Pirotecnica Posca</p>
+            <p class="opacity-90">Località Monastria Snc<br>88069 Stalettì (CZ) - Italia</p>
+            <p class="opacity-90">P.IVA: 03520550793</p>
+            <p class="opacity-90">Sede Legale: Via Pace 2, Stalettì (CZ)</p>
+          </div>
+        </div>
+
+        <!-- Colonna 2 – Contatti -->
+        <div class="flex flex-col items-center md:items-start space-y-4 text-lg">
+          <h3 class="text-2xl font-['Bebas_Neue'] mb-4 text-accent">Contatti</h3>
+          <p>
+            <i class="fas fa-envelope mr-3"></i>
+            <a href="mailto:info@pirotecnicaposca.it" class="hover:text-accent transition">info@pirotecnicaposca.it</a>
+          </p>
+          <p>
+            <i class="fas fa-phone mr-3"></i>
+            <a href="tel:+393388335179" class="hover:text-accent transition">+39 338 833 5179</a>
+          </p>
+          <div class="flex space-x-6 mt-6">
+            <a href="https://www.facebook.com/PirotecnicaPosca" target="_blank" class="text-3xl hover:text-accent transition">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/PirotecnicaPosca" target="_blank" class="text-3xl hover:text-accent transition">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Colonna 3 – Link Legali -->
+        <div class="flex flex-col items-center md:items-end space-y-3">
+          <h3 class="text-2xl font-['Bebas_Neue'] mb-6 text-accent">Informazioni</h3>
+          <ul class="space-y-3 text-lg">
+            <li><a href="privacy-policy.html" class="hover:text-accent transition">Privacy Policy</a></li>
+            <li><a href="cookie-policy.html" class="hover:text-accent transition">Cookie Policy</a></li>
+            <li><a href="pagamenti-spedizioni.html" class="hover:text-accent transition">Pagamenti e Spedizioni</a></li>
+            <li><a href="termini-condizioni.html" class="hover:text-accent transition">Termini e Condizioni</a></li>
+          </ul>
+          <p class="mt-10 text-sm opacity-70">
+            © 2025 Pirotecnica Posca<br>Tutti i diritti riservati.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+// Gestione Cookie GDPR 2025
+const cookieBanner = document.getElementById('cookie-banner');
+const modal = document.getElementById('cookie-modal');
+
+function showBanner() {
+  if (!localStorage.getItem('cookie-consent')) {
+    cookieBanner.classList.remove('translate-y-full');
+  }
+}
+
+function setConsent(consent) {
+  localStorage.setItem('cookie-consent', JSON.stringify(consent));
+  cookieBanner.classList.add('translate-y-full');
+  setTimeout(() => cookieBanner.classList.add('hidden'), 500);
+  loadCookies(consent);
+}
+
+function loadCookies(consent) {
+  if (consent.analytics) {
+    // Esempio: carica Google Analytics
+    console.log('Analytics caricati');
+  }
+  if (consent.marketing) {
+    // Esempio: carica Facebook Pixel
+    console.log('Marketing caricati');
+  }
+}
+
+// Pulsanti
+document.getElementById('accept-all-cookies')?.addEventListener('click', () => {
+  setConsent({ necessary: true, analytics: true, marketing: true });
+});
+
+document.getElementById('reject-non-essential')?.addEventListener('click', () => {
+  setConsent({ necessary: true, analytics: false, marketing: false });
+});
+
+document.getElementById('open-cookie-settings')?.addEventListener('click', () => {
+  modal.classList.remove('hidden');
+});
+
+document.getElementById('save-cookie-prefs')?.addEventListener('click', () => {
+  const consent = {
+    necessary: true,
+    analytics: document.querySelector('[data-category="analytics"]').checked,
+    marketing: document.querySelector('[data-category="marketing"]').checked
+  };
+  setConsent(consent);
+  modal.classList.add('hidden');
+});
+
+// Avvio
+showBanner();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
